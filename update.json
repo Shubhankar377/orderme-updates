@@ -1,1 +1,5 @@
-{"version":"0.18.4","url":"https://github.com/Shubhankar377/orderme-updates","notes":"Private beta build."}
+﻿{
+    "version":  "0.19.3",
+    "url":  "https://github.com/Shubhankar377/orderme-updates",
+    "notes":  "Automatic malware signature updates, one-click recommended protection, clearer warnings."
+}
