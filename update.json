@@ -1,5 +1,8 @@
 {
-    "version": "0.19.4",
-    "url":  "https://github.com/Shubhankar377/orderme-updates",
-    "notes":  "Automatic malware signature updates, one-click recommended protection, clearer warnings."
+  "version": "0.20.1",
+  "url": "https://github.com/Shubhankar377/orderme-updates",
+  "notes": "test update",
+  "installerUrl": "https://github.com/Shubhankar377/orderme-updates/releases/download/v0.20.1-test/SecuriteUltimate-Setup-0.20.1.exe",
+  "sha256": "921B14616FB29A61B530EE9593B86283F67FF334D049DA891F601C6EDFDCBC66",
+  "size": 50830486
 }
