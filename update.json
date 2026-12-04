@@ -1,8 +1,8 @@
 {
-  "version": "0.20.1",
+  "version": "0.21.4",
   "url": "https://github.com/Shubhankar377/orderme-updates",
-  "notes": "test update",
-  "installerUrl": "https://github.com/Shubhankar377/orderme-updates/releases/download/v0.20.1-test/SecuriteUltimate-Setup-0.20.1.exe",
-  "sha256": "921B14616FB29A61B530EE9593B86283F67FF334D049DA891F601C6EDFDCBC66",
-  "size": 50830486
+  "notes": "Detects mass file deletion; licence trial",
+  "installerUrl": "https://github.com/Shubhankar377/orderme-updates/releases/download/v0.21.4/SecuriteUltimate-Setup-0.21.4.exe",
+  "sha256": "C27F9F1B1EFF9D95FB12FCBACE150AE0C11B8473CAA9E109FA6E6E353B4E5AFF",
+  "size": 50864471
 }
